@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | My To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+
+  <div class="dashboard-container">
+    
+    <!-- Header -->
+    <header class="dashboard-header">
+      <h1>My To-Do List</h1>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </header>
+
+    <!-- Add Task Section -->
+    <section class="add-task-section">
+      
+
+      <div class="task-input-row">
+        <input type="text" id="taskInput" placeholder="Add a new task..." />
+        <button id="addTaskBtn" class="add-btn">Add Task</button>
+      </div>
+
+      <div class="task-options-row">
+        <select id="prioritySelect">
+          <option value="High">High</option>
+          <option value="Medium" selected>Medium</option>
+          <option value="Low">Low</option>
+        </select>
+
+        <input type="date" id="dueDateInput" />
+      </div>
+    </section>
+
+    <!-- Filter Tabs -->
+    <section class="filter-section">
+      <button id="activeTab" class="filter-btn active-filter">Active</button>
+      <button id="completedTab" class="filter-btn">Completed</button>
+
+      <select id="priorityFilter" class="priority-filter">
+        <option value="All">All Priority</option>
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+      </select>
+    </section>
+
+    <!-- Task List -->
+    <section class="tasks-section">
+      <div id="taskList" class="task-list">
+
+        <!-- Example Task -->
+        <div class="task-card">
+          <div class="task-left">
+            <input type="checkbox" class="task-checkbox" />
+          </div>
+
+          <div class="task-content">
+            <h3 class="task-title">Finish cloud project</h3>
+            <div class="task-meta">
+              <span class="priority-tag high">High</span>
+              <span class="task-date">Due: 2026-05-20</span>
+            </div>
+          </div>
+
+          <div class="task-actions">
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script12.js"></script>
+</body>
+</html>
