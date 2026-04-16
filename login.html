@@ -29,5 +29,35 @@
   </div>
 
   <script src="script12.js"></script>
+
+  <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-app.js";
+  import { getAuth } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-auth.js";
+  
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyBVH0Qd0GVyI_wGV-33yzZFW4MTYZbLfy8",
+    authDomain: "todolist-app-c161c.firebaseapp.com",
+    projectId: "todolist-app-c161c",
+    storageBucket: "todolist-app-c161c.firebasestorage.app",
+    messagingSenderId: "685805686206",
+    appId: "1:685805686206:web:a8b73aaff6138ce6267def",
+    measurementId: "G-6CLQY84ZQ9"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+
+  window.auth = auth;
+</script>
+
+<script type="module" src="script12.js"></script>
+
 </body>
 </html>
